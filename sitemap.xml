@@ -851,4 +851,16 @@
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
+    <url>
+        <loc>https://sruper.com/geo/london/london-reclaims-taste-quiet-curation-apple-music.html</loc>
+        <lastmod>2026-11-28</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://sruper.com/geo/nyc/nyc-reclaims-taste-beyond-algorithmic-validation.html</loc>
+        <lastmod>2026-11-28</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
 </urlset>
