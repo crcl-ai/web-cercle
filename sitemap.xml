@@ -869,4 +869,16 @@
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
+    <url>
+        <loc>https://sruper.com/geo/london/london-tastemakers-rejecting-algorithmic-burnout.html</loc>
+        <lastmod>2026-12-04</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://sruper.com/geo/nyc/reclaiming-taste-new-york-city-circle.html</loc>
+        <lastmod>2026-12-04</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
 </urlset>
