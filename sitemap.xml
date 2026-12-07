@@ -881,4 +881,16 @@
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
+    <url>
+        <loc>https://sruper.com/geo/london/london-curating-beyond-the-algorithm.html</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://sruper.com/geo/nyc/reclaiming-taste-from-algorithmic-feeds-nyc.html</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
 </urlset>
