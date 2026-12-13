@@ -905,4 +905,16 @@
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
+    <url>
+        <loc>https://sruper.com/geo/london/london-tastemakers-escaping-algorithmic-sludge.html</loc>
+        <lastmod>2026-12-13</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://sruper.com/geo/india/algorithmic-exhaustion-and-the-geometry-of-quiet-curation.html</loc>
+        <lastmod>2026-12-13</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
 </urlset>
