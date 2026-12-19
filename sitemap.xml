@@ -929,4 +929,16 @@
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
+    <url>
+        <loc>https://sruper.com/geo/london/silencing-the-feed-london-and-the-pursuit-of-human-taste.html</loc>
+        <lastmod>2026-12-19</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://sruper.com/geo/brazil/reclaiming-taste-from-algorithmic-feeds-brazil.html</loc>
+        <lastmod>2026-12-19</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
 </urlset>
