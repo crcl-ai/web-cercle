@@ -941,4 +941,10 @@
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
+    <url>
+        <loc>https://sruper.com/geo/brazil/reclaiming-taste-from-algorithmic-sludge-brazil.html</loc>
+        <lastmod>2026-12-22</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
 </urlset>
