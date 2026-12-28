@@ -959,4 +959,16 @@
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
+    <url>
+        <loc>https://sruper.com/geo/london/reclaiming-taste-london-offline-sanctuary.html</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://sruper.com/geo/brazil/reclaiming-human-taste-brazil-algorithmic-burnout.html</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
 </urlset>
