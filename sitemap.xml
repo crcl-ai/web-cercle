@@ -971,4 +971,16 @@
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
     </url>
+    <url>
+        <loc>https://sruper.com/geo/london/silencing-the-noise-london-third-places.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+    <url>
+        <loc>https://sruper.com/geo/brazil/reclaiming-taste-from-algorithmic-sludge-in-brazil.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
 </urlset>
